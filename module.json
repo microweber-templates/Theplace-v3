@@ -1,0 +1,11 @@
+{
+    "name": "Theplace",
+    "alias": "theplace",
+    "description": "The Place \u2014 a restaurant & diner standalone child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Theplace\\Providers\\TheplaceTemplateServiceProvider"
+    ],
+    "files": []
+}

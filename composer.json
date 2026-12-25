@@ -1,0 +1,25 @@
+{
+    "name": "microweber-template/theplace",
+    "description": "The Place — a restaurant & diner standalone child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "restaurant",
+        "diner",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://theplace.sites.microweber.page/",
+        "target-dir": "Theplace"
+    },
+    "license": "MIT"
+}
