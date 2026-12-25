@@ -159,7 +159,7 @@ description: Home
                             <div class="col-12 col-md-6"><input type="time" name="time" placeholder="Time Clock*"></div>
                             <div class="col-12 col-md-6"><input type="number" name="seats" placeholder="Seats*"></div>
                             <div class="col-12 col-md-6"><input type="email" name="email" placeholder="Email*"></div>
-                            <div class="col-12"><textarea name="notes" placeholder="Do you have any notes?"></textarea></div>
+                            <div class="col-12"><input type="text" name="notes" placeholder="Do you have any notes?"></div>
                         </div>
                         <div class="tp-form-actions">
                             <button class="tp-btn tp-btn--accent" type="submit">Reserve</button>
