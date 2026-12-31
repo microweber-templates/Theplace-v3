@@ -112,16 +112,16 @@ description: Home
                     <p class="tp-lead">Our menu is prepared by the special advice of Cheff Manchev. All the products we use to prepare the dishes are environmentally friendly, healthy and delicious.</p>
                     <div class="row g-4">
                         <div class="col-12 col-md-6">
-                            <div class="tp-menu-row"><h4>Mussales Soup</h4><span class="tp-dots"></span><span class="tp-price">$ 23.00</span><p>Lorem ipsum has been the industry's standard dummy text.</p></div>
-                            <div class="tp-menu-row"><h4>Italian Spaghetti</h4><span class="tp-dots"></span><span class="tp-price">$ 12.00</span><p>Lorem ipsum has been the industry's standard dummy text.</p></div>
-                            <div class="tp-menu-row"><h4>Beef Burger</h4><span class="tp-dots"></span><span class="tp-price">$ 10.00</span><p>Lorem ipsum has been the industry's standard dummy text.</p></div>
-                            <div class="tp-menu-row"><h4>Stuffed Strawberry</h4><span class="tp-dots"></span><span class="tp-price">$ 15.00</span><p>Lorem ipsum has been the industry's standard dummy text.</p></div>
+                            <div class="tp-menu-row"><h4>Mussales Soup</h4><span class="tp-dots"></span><span class="tp-price">$ 23.00</span><p>A rich, aromatic broth of fresh mussels simmered with garlic, white wine and herbs.</p></div>
+                            <div class="tp-menu-row"><h4>Italian Spaghetti</h4><span class="tp-dots"></span><span class="tp-price">$ 12.00</span><p>Classic hand-rolled pasta tossed in our slow-cooked tomato and basil sauce.</p></div>
+                            <div class="tp-menu-row"><h4>Beef Burger</h4><span class="tp-dots"></span><span class="tp-price">$ 10.00</span><p>Char-grilled prime beef with melted cheese and crisp salad in a toasted brioche bun.</p></div>
+                            <div class="tp-menu-row"><h4>Stuffed Strawberry</h4><span class="tp-dots"></span><span class="tp-price">$ 15.00</span><p>Sweet strawberries filled with mascarpone cream and finished with dark chocolate.</p></div>
                         </div>
                         <div class="col-12 col-md-6">
-                            <div class="tp-menu-row"><h4>Sicilian Meatballs</h4><span class="tp-dots"></span><span class="tp-price">$ 25.00</span><p>Lorem ipsum has been the industry's standard dummy text.</p></div>
-                            <div class="tp-menu-row"><h4>Seafood Salad</h4><span class="tp-dots"></span><span class="tp-price">$ 17.00</span><p>Lorem ipsum has been the industry's standard dummy text.</p></div>
-                            <div class="tp-menu-row"><h4>Roast Chicken</h4><span class="tp-dots"></span><span class="tp-price">$ 23.00</span><p>Lorem ipsum has been the industry's standard dummy text.</p></div>
-                            <div class="tp-menu-row"><h4>Grilled Fish</h4><span class="tp-dots"></span><span class="tp-price">$ 37.00</span><p>Lorem ipsum has been the industry's standard dummy text.</p></div>
+                            <div class="tp-menu-row"><h4>Sicilian Meatballs</h4><span class="tp-dots"></span><span class="tp-price">$ 25.00</span><p>Tender beef-and-pork meatballs braised in a fragrant Sicilian tomato sauce.</p></div>
+                            <div class="tp-menu-row"><h4>Seafood Salad</h4><span class="tp-dots"></span><span class="tp-price">$ 17.00</span><p>Chilled prawns, calamari and mussels over crisp greens with a lemon dressing.</p></div>
+                            <div class="tp-menu-row"><h4>Roast Chicken</h4><span class="tp-dots"></span><span class="tp-price">$ 23.00</span><p>Herb-roasted free-range chicken with golden potatoes and seasonal vegetables.</p></div>
+                            <div class="tp-menu-row"><h4>Grilled Fish</h4><span class="tp-dots"></span><span class="tp-price">$ 37.00</span><p>Fresh catch of the day grilled over an open flame with olive oil and lemon.</p></div>
                         </div>
                     </div>
                 </div>
@@ -131,16 +131,16 @@ description: Home
                 <div class="tp-wrap">
                     <div class="row g-4">
                         <div class="col-6 col-md-3">
-                            <div class="tp-feature"><div class="tp-ic"><i class="mdi mdi-leaf"></i></div><h5>Fresh Ingredients</h5><p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p></div>
+                            <div class="tp-feature"><div class="tp-ic"><i class="mdi mdi-leaf"></i></div><h5>Fresh Ingredients</h5><p>Locally sourced produce delivered daily and prepared the moment you order.</p></div>
                         </div>
                         <div class="col-6 col-md-3">
-                            <div class="tp-feature"><div class="tp-ic"><i class="mdi mdi-food-apple"></i></div><h5>Healthy Meals</h5><p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p></div>
+                            <div class="tp-feature"><div class="tp-ic"><i class="mdi mdi-food-apple"></i></div><h5>Healthy Meals</h5><p>Balanced dishes made with wholesome ingredients and no hidden extras.</p></div>
                         </div>
                         <div class="col-6 col-md-3">
-                            <div class="tp-feature"><div class="tp-ic"><i class="mdi mdi-silverware-variant"></i></div><h5>Mediterranean Taste</h5><p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p></div>
+                            <div class="tp-feature"><div class="tp-ic"><i class="mdi mdi-silverware-variant"></i></div><h5>Mediterranean Taste</h5><p>Sun-ripened flavours and time-honoured recipes from across the coast.</p></div>
                         </div>
                         <div class="col-6 col-md-3">
-                            <div class="tp-feature"><div class="tp-ic"><i class="mdi mdi-heart-outline"></i></div><h5>Eating Well</h5><p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p></div>
+                            <div class="tp-feature"><div class="tp-ic"><i class="mdi mdi-heart-outline"></i></div><h5>Eating Well</h5><p>Generous portions that are as good for you as they are satisfying.</p></div>
                         </div>
                     </div>
                 </div>
@@ -196,17 +196,17 @@ description: Home
                 <div class="tp-wrap">
                     <span class="tp-eyebrow">From Our Blog</span>
                     <h2 class="tp-title">Special Recipes</h2>
-                    <p class="tp-lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Discover our chef's favourite dishes and the stories behind them.</p>
+                    <p class="tp-lead">Discover our chef's favourite dishes and the stories behind them.</p>
                     <module type="posts" template="skin-1" limit="3" />
                     <div class="row g-4" style="margin-top:10px">
                         <div class="col-12 col-md-4">
-                            <article class="tp-card"><img src="{{ template_asset('img/dish-ribs.jpg') }}" alt=""><div class="tp-card-body"><h4>Italian Famous Pasta with Meat and Cheese</h4><p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p><small>3 Comments</small></div></article>
+                            <article class="tp-card"><img src="{{ template_asset('img/dish-ribs.jpg') }}" alt=""><div class="tp-card-body"><h4>Italian Famous Pasta with Meat and Cheese</h4><p>Our chef shares the secret to a rich, comforting pasta the whole family will love.</p><small>3 Comments</small></div></article>
                         </div>
                         <div class="col-12 col-md-4">
-                            <article class="tp-card"><img src="{{ template_asset('img/dish-sushi.jpg') }}" alt=""><div class="tp-card-body"><h4>Top 10 Best Recipes for Taste and Healthy Desserts</h4><p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p><small>2 Comments</small></div></article>
+                            <article class="tp-card"><img src="{{ template_asset('img/dish-sushi.jpg') }}" alt=""><div class="tp-card-body"><h4>Top 10 Best Recipes for Taste and Healthy Desserts</h4><p>Sweet treats that are light, wholesome and surprisingly simple to make at home.</p><small>2 Comments</small></div></article>
                         </div>
                         <div class="col-12 col-md-4">
-                            <article class="tp-card"><img src="{{ template_asset('img/dish-greens.jpg') }}" alt=""><div class="tp-card-body"><h4>How to Make a Renovated and Fine Steak with Marinade</h4><p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p><small>1 Comment</small></div></article>
+                            <article class="tp-card"><img src="{{ template_asset('img/dish-greens.jpg') }}" alt=""><div class="tp-card-body"><h4>How to Make a Renovated and Fine Steak with Marinade</h4><p>Master the perfect marinade and cooking time for a tender, flavourful steak every time.</p><small>1 Comment</small></div></article>
                         </div>
                     </div>
                 </div>
